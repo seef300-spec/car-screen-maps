@@ -17,7 +17,7 @@ from make_map import build, package, REGIONS
 ALIASES = {
     'riyadh': 'central', 'riyad': 'central', 'riyadhregion': 'central',
     'qassim': 'central', 'qaseem': 'central', 'qasym': 'central', 'qasim': 'central',
-    'hail': 'central',
+    'hail': 'central', 'hayel': 'central', 'hailregion': 'central',
     'eastern': 'east', 'easternprovince': 'east', 'easternregion': 'east', 'ashsharqiyah': 'east',
     'makkah': 'west', 'makkahprovince': 'west', 'makkahregion': 'west', 'mecca': 'west',
     'madinah': 'west', 'medina': 'west', 'madinahregion': 'west',
