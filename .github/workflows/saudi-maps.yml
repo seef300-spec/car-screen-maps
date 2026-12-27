@@ -31,17 +31,8 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/maps"
           curl --fail --location --retry 3 https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf -o "$RUNNER_TEMP/maps/gcc.osm.pbf"
-          python - <<'PY'
-          import json, os, urllib.request
-          root = os.path.join(os.environ['RUNNER_TEMP'], 'maps')
-          url = 'https://www.geoboundaries.org/api/current/gbOpen/SAU/ADM1/'
-          with urllib.request.urlopen(url, timeout=90) as response:
-              meta = json.load(response)
-          with urllib.request.urlopen(meta['gjDownloadURL'], timeout=180) as response:
-              data = response.read()
-          with open(os.path.join(root, 'boundaries.geojson'), 'wb') as f:
-              f.write(data)
-          PY
+          curl --fail --location --retry 3 https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/main/releaseData/gbOpen/SAU/ADM1/geoBoundaries-SAU-ADM1_simplified.geojson -o "$RUNNER_TEMP/maps/boundaries.geojson"
+          echo "cf50a59ddcda0fc4539c12799c320b9936fd75f47c1b5562ef548436d9169e13  $RUNNER_TEMP/maps/boundaries.geojson" | sha256sum --check
       - name: Build and validate map parts
         run: |
           python tools/build_saudi.py "$RUNNER_TEMP/maps/gcc.osm.pbf" "$RUNNER_TEMP/maps/boundaries.geojson" "$RUNNER_TEMP/output"
