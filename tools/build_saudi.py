@@ -25,12 +25,14 @@ ALIASES = {
     'jazan': 'south', 'jizan': 'south', 'jizanregion': 'south',
     'najran': 'south', 'albahah': 'south', 'bahah': 'south', 'baha': 'south',
     'tabuk': 'north', 'tabouk': 'north', 'northernborders': 'north',
-    'northernbordersregion': 'north', 'jawf': 'north', 'aljawf': 'north', 'jouf': 'north',
+    'northernbordersregion': 'north', 'hududashshamaliyah': 'north',
+    'northernareas': 'north', 'jawf': 'north', 'aljawf': 'north', 'jouf': 'north',
 }
 
 def classify(name):
     key = re.sub('[^a-z]', '', str(name).lower())
-    for candidate in (key, key.removeprefix('al'), key.removesuffix('region').removesuffix('province')):
+    base = key.removesuffix('region').removesuffix('province').removesuffix('area')
+    for candidate in (key, key.removeprefix('al'), base, base.removeprefix('al')):
         if candidate in ALIASES:
             return ALIASES[candidate]
     return None
