@@ -1,0 +1,57 @@
+name: Build Saudi offline maps
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/build_saudi.py'
+      - 'tools/make_map.py'
+      - 'tools/publish_saudi.py'
+      - '.github/workflows/saudi-maps.yml'
+permissions:
+  contents: write
+concurrency:
+  group: saudi-map-build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install map tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y osmium-tool
+          python -m pip install osmium shapely
+      - name: Download OSM data and Saudi boundaries
+        run: |
+          mkdir -p "$RUNNER_TEMP/maps"
+          curl --fail --location --retry 3 https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf -o "$RUNNER_TEMP/maps/gcc.osm.pbf"
+          python - <<'PY'
+          import json, os, urllib.request
+          root = os.path.join(os.environ['RUNNER_TEMP'], 'maps')
+          url = 'https://www.geoboundaries.org/api/current/gbOpen/SAU/ADM1/'
+          with urllib.request.urlopen(url, timeout=90) as response:
+              meta = json.load(response)
+          with urllib.request.urlopen(meta['gjDownloadURL'], timeout=180) as response:
+              data = response.read()
+          with open(os.path.join(root, 'boundaries.geojson'), 'wb') as f:
+              f.write(data)
+          PY
+      - name: Build and validate map parts
+        run: |
+          python tools/build_saudi.py "$RUNNER_TEMP/maps/gcc.osm.pbf" "$RUNNER_TEMP/maps/boundaries.geojson" "$RUNNER_TEMP/output"
+      - name: Publish validated catalog
+        run: |
+          python tools/publish_saudi.py "$RUNNER_TEMP/output" .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add maps.json saudi
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish Saudi offline map parts"
+            git push
+          fi
