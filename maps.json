@@ -13,6 +13,3464 @@
     50.2591,
     26.7865
    ]
+  },
+  {
+   "id": "central-39-25",
+   "name": "الرياض 39 / 25",
+   "file": "saudi/central-39-25.zip",
+   "size": 16935,
+   "sha256": "ae6e341996f4e2c7da2ab83da18be440fa9e202fdc5c081f718aadea7d64ab84",
+   "box": [
+    39.7168,
+    25.6474,
+    40.1119,
+    25.8445
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-39-26",
+   "name": "الرياض 39 / 26",
+   "file": "saudi/central-39-26.zip",
+   "size": 50719,
+   "sha256": "0dc2e4f538cea544a2291de1e1bddf5cb02825318db456fca0b72ad8a67d892c",
+   "box": [
+    39.3371,
+    26.0295,
+    40.4604,
+    26.9354
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-39-27",
+   "name": "الرياض 39 / 27",
+   "file": "saudi/central-39-27.zip",
+   "size": 37348,
+   "sha256": "810ad25694a4bc13577fddd1052998873f441de167ef83f0dfc9232fe9623fdc",
+   "box": [
+    38.901,
+    27.2666,
+    40.0093,
+    27.4686
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-40-25",
+   "name": "الرياض 40 / 25",
+   "file": "saudi/central-40-25.zip",
+   "size": 320952,
+   "sha256": "ab19ce496470369c840faf11a2640e296b6fbeacfa83dd18629556e702e50e25",
+   "box": [
+    39.7168,
+    25.0798,
+    41.3132,
+    26.053
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-40-26",
+   "name": "الرياض 40 / 26",
+   "file": "saudi/central-40-26.zip",
+   "size": 465541,
+   "sha256": "daa707ae642342f84256b5e71d8d08fc7302e5fb55768b4bb6d713c318cee48d",
+   "box": [
+    39.9344,
+    25.9553,
+    41.3284,
+    27.1012
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-40-27",
+   "name": "الرياض 40 / 27",
+   "file": "saudi/central-40-27.zip",
+   "size": 232788,
+   "sha256": "26389af243094009f7bf2633b3c4cadc78a1303fd28adb92e0b7ca609cc563a1",
+   "box": [
+    38.901,
+    26.9743,
+    41.1571,
+    28.0125
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-40-28",
+   "name": "الرياض 40 / 28",
+   "file": "saudi/central-40-28.zip",
+   "size": 98517,
+   "sha256": "8c53a4ffbef4d96b5dba6cb2e553c3a55dbbf3cc2606bbc5d060aa4622d7601c",
+   "box": [
+    40.284,
+    27.9684,
+    41.0238,
+    28.7706
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-41-23",
+   "name": "الرياض 41 / 23",
+   "file": "saudi/central-41-23.zip",
+   "size": 12195,
+   "sha256": "5bfc90b175b6343cb1c11b5b340ff1fa9a04dec9157d7c89a1e0c660c9d01c21",
+   "box": [
+    41.9311,
+    23.7249,
+    42.3571,
+    23.8198
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-41-24",
+   "name": "الرياض 41 / 24",
+   "file": "saudi/central-41-24.zip",
+   "size": 153751,
+   "sha256": "8dad69458701cb7aa79ecd965892e02a8b29e47e9d21e77995a5a4814f208db1",
+   "box": [
+    41.0367,
+    24.0924,
+    43.377,
+    25.4396
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-41-25",
+   "name": "الرياض 41 / 25",
+   "file": "saudi/central-41-25.zip",
+   "size": 307155,
+   "sha256": "e507b0b5fae722e5630f2c9ccac4749b866c00916fba7b1e8086cb94c6b72cfc",
+   "box": [
+    40.8032,
+    24.9504,
+    42.2357,
+    26.2649
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-41-26",
+   "name": "الرياض 41 / 26",
+   "file": "saudi/central-41-26.zip",
+   "size": 553123,
+   "sha256": "f70c3e439344ec8822625cd8a28f9221be1b612ea1f4d2c3e85fe6b94e67da45",
+   "box": [
+    40.586,
+    25.756,
+    42.1144,
+    27.3276
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-41-27",
+   "name": "الرياض 41 / 27",
+   "file": "saudi/central-41-27.zip",
+   "size": 1448241,
+   "sha256": "4b32bee4389d150da10285ad2a9de24b071fcf1571973b90f84fd98e889e3716",
+   "box": [
+    40.9178,
+    26.8658,
+    42.347,
+    28.0292
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-41-28",
+   "name": "الرياض 41 / 28",
+   "file": "saudi/central-41-28.zip",
+   "size": 136111,
+   "sha256": "608ed27096e0bc2abe1850cb2448339835cd7a7f4839b04ff319967fc6d304d5",
+   "box": [
+    40.9383,
+    27.772,
+    42.1016,
+    28.3824
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-42-22",
+   "name": "الرياض 42 / 22",
+   "file": "saudi/central-42-22.zip",
+   "size": 60443,
+   "sha256": "255e4df5e305b675e8cd77e64a90d8b832e8d746e519b51cef05c5509b58263c",
+   "box": [
+    42.3595,
+    22.2657,
+    43.3025,
+    23.0534
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-42-23",
+   "name": "الرياض 42 / 23",
+   "file": "saudi/central-42-23.zip",
+   "size": 368833,
+   "sha256": "b98ff887248ca1629593022a89ac43611d27c8efd00808598f5a2815ad4e47e9",
+   "box": [
+    41.9311,
+    22.9285,
+    43.3567,
+    24.6827
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-42-24",
+   "name": "الرياض 42 / 24",
+   "file": "saudi/central-42-24.zip",
+   "size": 480225,
+   "sha256": "653c5d53e53129b540e3b8761c5f8aa002c0db0bb1177a0ab865639682134b70",
+   "box": [
+    41.0367,
+    23.9024,
+    43.377,
+    25.0576
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-42-25",
+   "name": "الرياض 42 / 25",
+   "file": "saudi/central-42-25.zip",
+   "size": 572597,
+   "sha256": "4509e0f25fe8d81653ce6b4d00fcffabbb4ea1e50c81d0c918afa89fd9dc1872",
+   "box": [
+    41.6008,
+    24.9504,
+    43.1073,
+    26.1137
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-42-26",
+   "name": "الرياض 42 / 26",
+   "file": "saudi/central-42-26.zip",
+   "size": 539058,
+   "sha256": "ba90034f85ba6dd785b5362b1a621afe424e18e2d0d85fedcb1a2af731c0673a",
+   "box": [
+    41.8808,
+    25.8611,
+    43.2057,
+    27.0677
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-42-27",
+   "name": "الرياض 42 / 27",
+   "file": "saudi/central-42-27.zip",
+   "size": 753610,
+   "sha256": "d150fed2ea3bbfe3619104a59f1afcc3224b68eb1d05cf59fb48390d9bdab371",
+   "box": [
+    41.7468,
+    26.9413,
+    43.3174,
+    28.2095
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-42-28",
+   "name": "الرياض 42 / 28",
+   "file": "saudi/central-42-28.zip",
+   "size": 229657,
+   "sha256": "2aa0d11cd26d02e23d50737575f082d3e6df2b2af4bee990a499202a0f3a7b37",
+   "box": [
+    41.7468,
+    27.848,
+    43.0026,
+    29.9128
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-43-20",
+   "name": "الرياض 43 / 20",
+   "file": "saudi/central-43-20.zip",
+   "size": 48138,
+   "sha256": "d942f180dfb62ed6e5bd58f68a173ef2fbae4008e314b7e14f413ec538b3abd0",
+   "box": [
+    43.5827,
+    20.4705,
+    44.5422,
+    21.0416
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-43-21",
+   "name": "الرياض 43 / 21",
+   "file": "saudi/central-43-21.zip",
+   "size": 77876,
+   "sha256": "126702733e0dc73df7b8992cfa5d421d37566492ec55b7ee4f5b251f24cf2732",
+   "box": [
+    43.5675,
+    20.4705,
+    44.5422,
+    21.6602
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-43-22",
+   "name": "الرياض 43 / 22",
+   "file": "saudi/central-43-22.zip",
+   "size": 32382,
+   "sha256": "86fc7d1cdede0ef2b0ac4f9c880d374e7d136f43fd6de8bea36ab9ec27ec29c9",
+   "box": [
+    42.6446,
+    22.2657,
+    43.3025,
+    22.9188
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-43-23",
+   "name": "الرياض 43 / 23",
+   "file": "saudi/central-43-23.zip",
+   "size": 186962,
+   "sha256": "b2801551ad1a1ce39e6202e211fd290e355757a4c799c7d6f09c5cecbc9d53f8",
+   "box": [
+    42.9391,
+    23.0927,
+    44.2272,
+    24.1934
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-43-24",
+   "name": "الرياض 43 / 24",
+   "file": "saudi/central-43-24.zip",
+   "size": 788693,
+   "sha256": "3e1aa6092e0d39fe4536b1bfb744bc6f98a93541cc70a5dd5654912293753333",
+   "box": [
+    41.0368,
+    23.9509,
+    44.2994,
+    25.1065
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-43-25",
+   "name": "الرياض 43 / 25",
+   "file": "saudi/central-43-25.zip",
+   "size": 1233050,
+   "sha256": "b7daea68d28ea564a8acbdbe495189faa08cd95cb77844462cd6353bb1b426de",
+   "box": [
+    42.9104,
+    24.841,
+    44.1462,
+    26.0527
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-43-26",
+   "name": "الرياض 43 / 26",
+   "file": "saudi/central-43-26.zip",
+   "size": 2667590,
+   "sha256": "473a760b22f73170b17b498b10ccbcf8e100d9bf4c383dc27831e704d75c58ae",
+   "box": [
+    42.7935,
+    25.8805,
+    44.2019,
+    27.2476
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-43-27",
+   "name": "الرياض 43 / 27",
+   "file": "saudi/central-43-27.zip",
+   "size": 383618,
+   "sha256": "3336514a875d2d47aa2f7079718cada4790fa2dc36b9efc7dfbc95ad10337379",
+   "box": [
+    42.4127,
+    26.6001,
+    44.3253,
+    28.006
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-43-28",
+   "name": "الرياض 43 / 28",
+   "file": "saudi/central-43-28.zip",
+   "size": 76193,
+   "sha256": "864e765fc745a20c413ae126ee035430805290fe98307572f2cc2b284a394c50",
+   "box": [
+    42.9931,
+    27.9975,
+    43.7273,
+    28.752
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-44-19",
+   "name": "الرياض 44 / 19",
+   "file": "saudi/central-44-19.zip",
+   "size": 38187,
+   "sha256": "e80409c2241b1d20f751dbeee1379463173a904e100bd6abe54632b5cfdfe3af",
+   "box": [
+    44.0283,
+    19.8009,
+    45.0497,
+    20.4004
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-44-20",
+   "name": "الرياض 44 / 20",
+   "file": "saudi/central-44-20.zip",
+   "size": 439304,
+   "sha256": "5242a8115cd76e31639a004f0bf024d86cf72aaa093c6ffa6d08455c52e9421d",
+   "box": [
+    43.5827,
+    19.9107,
+    45.2934,
+    21.302
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-44-21",
+   "name": "الرياض 44 / 21",
+   "file": "saudi/central-44-21.zip",
+   "size": 70001,
+   "sha256": "43792698e430cf6dfddc4e495588929b1a067842513a49851421933b2766a187",
+   "box": [
+    43.9651,
+    20.7332,
+    44.8804,
+    22.0228
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-44-22",
+   "name": "الرياض 44 / 22",
+   "file": "saudi/central-44-22.zip",
+   "size": 160156,
+   "sha256": "8b6694ceca16a3623c95fdb4a9331a82b0be50db16c00f87c00f4e8ff9072ede",
+   "box": [
+    44.3158,
+    21.9176,
+    45.0434,
+    23.0084
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-44-23",
+   "name": "الرياض 44 / 23",
+   "file": "saudi/central-44-23.zip",
+   "size": 264968,
+   "sha256": "dafee1ad6b209b5b25c88dcda7992f3c55b0d134a5175400d920f3687566567e",
+   "box": [
+    43.9652,
+    22.989,
+    45.1919,
+    24.2323
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-44-24",
+   "name": "الرياض 44 / 24",
+   "file": "saudi/central-44-24.zip",
+   "size": 602099,
+   "sha256": "c7fa19591297297b5ee88d4f9a66423f2c3223740cfd8ac4d117a03204f4924c",
+   "box": [
+    43.6595,
+    23.9352,
+    45.2346,
+    25.0804
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-44-25",
+   "name": "الرياض 44 / 25",
+   "file": "saudi/central-44-25.zip",
+   "size": 815937,
+   "sha256": "f6de26d9808bdead8100072fb5079fe236cbac5d614c5793c6b43efd6f1cd855",
+   "box": [
+    43.8343,
+    24.7468,
+    45.2972,
+    26.1481
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-44-26",
+   "name": "الرياض 44 / 26",
+   "file": "saudi/central-44-26.zip",
+   "size": 1454195,
+   "sha256": "f5603ad07d284449b840e7632036292c349f56b9b31cf801ce1e25fe690ab24f",
+   "box": [
+    43.8468,
+    25.8318,
+    45.3442,
+    27.0213
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-44-27",
+   "name": "الرياض 44 / 27",
+   "file": "saudi/central-44-27.zip",
+   "size": 175592,
+   "sha256": "305311fbbc07959cfa0cf9299093f14fab33caef97a4ced3f6fd85e734fdf8a4",
+   "box": [
+    43.8168,
+    26.8745,
+    44.9356,
+    27.7952
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-45-19",
+   "name": "الرياض 45 / 19",
+   "file": "saudi/central-45-19.zip",
+   "size": 55712,
+   "sha256": "a831b5225fcfa4be202fc034e463bd5c93cfe7bf2fa6dd4301f203a6d82fd974",
+   "box": [
+    44.9466,
+    19.2578,
+    45.5835,
+    20.0818
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-45-20",
+   "name": "الرياض 45 / 20",
+   "file": "saudi/central-45-20.zip",
+   "size": 368419,
+   "sha256": "cc6ee048969b1d6ff130bf8310b5e4c9b57f31d9774d58370c5279ec927f33b0",
+   "box": [
+    44.8753,
+    19.8414,
+    46.1507,
+    21.0159
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-45-21",
+   "name": "الرياض 45 / 21",
+   "file": "saudi/central-45-21.zip",
+   "size": 84493,
+   "sha256": "34be70fd3c07f56b342d1d1cfcf6f9b3b3007da773276a5cf800550349edc476",
+   "box": [
+    44.9823,
+    20.8492,
+    46.03,
+    22.5517
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-45-22",
+   "name": "الرياض 45 / 22",
+   "file": "saudi/central-45-22.zip",
+   "size": 228310,
+   "sha256": "6bd9b8547661726c4c8fd8f87897bbfa04028f801808eb1c4507e5edfac5632d",
+   "box": [
+    44.9215,
+    21.9709,
+    46.1765,
+    23.8596
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-45-23",
+   "name": "الرياض 45 / 23",
+   "file": "saudi/central-45-23.zip",
+   "size": 481713,
+   "sha256": "2e11470fcaa03f7119d98a3c8c3a25886935a00cc6a12aef897bf2dbe5efe5a9",
+   "box": [
+    44.9228,
+    22.6513,
+    46.4688,
+    24.2323
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-45-24",
+   "name": "الرياض 45 / 24",
+   "file": "saudi/central-45-24.zip",
+   "size": 623286,
+   "sha256": "7f86729fef749b6e7b4fd83d26e0c4a9728f789f543bfbe8b638e1162d51ebef",
+   "box": [
+    44.814,
+    23.8085,
+    46.267,
+    25.1638
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-45-25",
+   "name": "الرياض 45 / 25",
+   "file": "saudi/central-45-25.zip",
+   "size": 1464049,
+   "sha256": "060a2ed2f3a01f5013f12f49ebd7b8d2dbcb21c39a35b48b4a5d09f23af916d2",
+   "box": [
+    44.7956,
+    24.5774,
+    46.2156,
+    26.1339
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-45-26",
+   "name": "الرياض 45 / 26",
+   "file": "saudi/central-45-26.zip",
+   "size": 322480,
+   "sha256": "4962d32cfe039d514ba7c0e14597766f6226988ba4f51fcbbc4f860a209cc672",
+   "box": [
+    44.8694,
+    25.837,
+    45.813,
+    27.0367
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-45-27",
+   "name": "الرياض 45 / 27",
+   "file": "saudi/central-45-27.zip",
+   "size": 41836,
+   "sha256": "7913e5d8840d6375e141d0255578e1e4cd798df99927398b31be82c94edafb2d",
+   "box": [
+    45.0165,
+    26.8842,
+    45.505,
+    27.3488
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-46-20",
+   "name": "الرياض 46 / 20",
+   "file": "saudi/central-46-20.zip",
+   "size": 15484,
+   "sha256": "7f4fdc6b2b14d772f65e1eae7bc7729cc818ff2ef352a9f759090d3101cd8e00",
+   "box": [
+    45.7897,
+    20.7163,
+    46.1507,
+    20.7872
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-46-21",
+   "name": "الرياض 46 / 21",
+   "file": "saudi/central-46-21.zip",
+   "size": 82451,
+   "sha256": "7d945c44c0b7c8f524749e1be8829dc769772366d780f0c8eafd2953aeaf02ff",
+   "box": [
+    45.946,
+    21.1051,
+    46.6382,
+    22.0312
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-46-22",
+   "name": "الرياض 46 / 22",
+   "file": "saudi/central-46-22.zip",
+   "size": 313608,
+   "sha256": "703ce1b07a401bc8dc271b2e13d24c37ec447ab718faf2ba1800e20d5d3cbbe9",
+   "box": [
+    45.1396,
+    21.9407,
+    46.9561,
+    23.0223
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-46-23",
+   "name": "الرياض 46 / 23",
+   "file": "saudi/central-46-23.zip",
+   "size": 446662,
+   "sha256": "10cedf1e6583813bdae6ed3101a850b5431b0a059a55f093cdaf5b2cd993688f",
+   "box": [
+    45.8407,
+    22.9394,
+    47.2384,
+    24.1618
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-46-24",
+   "name": "الرياض 46 / 24",
+   "file": "saudi/central-46-24.zip",
+   "size": 7012137,
+   "sha256": "d7f1aa8f71ef81baf0fdafaa5714903a777e1bd57dce5ee967ed42f10f6ec3c3",
+   "box": [
+    45.5167,
+    23.527,
+    47.1938,
+    25.1121
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-46-25",
+   "name": "الرياض 46 / 25",
+   "file": "saudi/central-46-25.zip",
+   "size": 711376,
+   "sha256": "d9a860c03c3fe1b861f32f27294e6676eabdc8354d19959e8e7f3dde5dcd9347",
+   "box": [
+    45.7985,
+    24.9412,
+    47.1436,
+    27.0001
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-46-26",
+   "name": "الرياض 46 / 26",
+   "file": "saudi/central-46-26.zip",
+   "size": 87111,
+   "sha256": "870f8c707c83e0bd5c832bca28cd617df18fec841a1ec1c897a109c3cb85cd23",
+   "box": [
+    45.9042,
+    25.918,
+    47.0279,
+    27.0001
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-47-23",
+   "name": "الرياض 47 / 23",
+   "file": "saudi/central-47-23.zip",
+   "size": 199010,
+   "sha256": "53eebadddee8864495398abe4437fa4b853f5c7e314d574fd4d4bf1c7a9e83b7",
+   "box": [
+    46.8613,
+    23.0234,
+    47.6349,
+    24.1003
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-47-24",
+   "name": "الرياض 47 / 24",
+   "file": "saudi/central-47-24.zip",
+   "size": 1095017,
+   "sha256": "4cd1907bd6cbef2a357ddd882e4711c39a038bd41460d623d2aaa3ee646c5ac9",
+   "box": [
+    46.8531,
+    23.5184,
+    48.108,
+    25.3793
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-47-25",
+   "name": "الرياض 47 / 25",
+   "file": "saudi/central-47-25.zip",
+   "size": 293290,
+   "sha256": "e6df06097fe8a12bc54ee80d38f5eaba7ae6bed03d0df6b7860931cb63053132",
+   "box": [
+    46.8049,
+    24.9439,
+    48.2672,
+    26.747
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-47-26",
+   "name": "الرياض 47 / 26",
+   "file": "saudi/central-47-26.zip",
+   "size": 139592,
+   "sha256": "3d8f7e037192e60fa4856999e9f52270cac6318a44d7bdc1320fb1bf2a01debf",
+   "box": [
+    46.5788,
+    25.4344,
+    48.2672,
+    27.0001
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-48-23",
+   "name": "الرياض 48 / 23",
+   "file": "saudi/central-48-23.zip",
+   "size": 24083,
+   "sha256": "fd74ffde2b5a547ff18475e58054e497f6f4804809aa1aac2da39c001a4cadca",
+   "box": [
+    48.0969,
+    23.9829,
+    48.7131,
+    24.1896
+   ],
+   "region": "central"
+  },
+  {
+   "id": "central-48-24",
+   "name": "الرياض 48 / 24",
+   "file": "saudi/central-48-24.zip",
+   "size": 71222,
+   "sha256": "b55bff5cf1cefd7df21b2346d440fe73e2136d7f20346af439e3b99168dea83e",
+   "box": [
+    47.9224,
+    23.9829,
+    48.7131,
+    24.9445
+   ],
+   "region": "central"
+  },
+  {
+   "id": "east-44-27",
+   "name": "الشرقية 44 / 27",
+   "file": "saudi/east-44-27.zip",
+   "size": 28100,
+   "sha256": "17e976162c9c1e1a8e3addf313c623a086d549aab7ea3ee6b9e1c0daf4cc0743",
+   "box": [
+    44.9129,
+    27.7065,
+    45.3907,
+    28.0338
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-45-27",
+   "name": "الشرقية 45 / 27",
+   "file": "saudi/east-45-27.zip",
+   "size": 245464,
+   "sha256": "a56ddc53273b2af5723d0ab6f7bc9576e82bab260ed3a9ead48a469d7e8a67d1",
+   "box": [
+    44.9129,
+    27.0829,
+    46.9398,
+    28.0835
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-45-28",
+   "name": "الشرقية 45 / 28",
+   "file": "saudi/east-45-28.zip",
+   "size": 493224,
+   "sha256": "7b8eab33e4850c6ce98a11dd96890f3dac5fbf65355282ee5eaeb1e8e1190d7d",
+   "box": [
+    44.9553,
+    27.8821,
+    46.0603,
+    28.7638
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-46-26",
+   "name": "الشرقية 46 / 26",
+   "file": "saudi/east-46-26.zip",
+   "size": 58708,
+   "sha256": "0fdefaa47da030d77c904e68252fd5c569020020f7ab19f7a7405674946a9479",
+   "box": [
+    46.5788,
+    25.9562,
+    47.1715,
+    27.0001
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-46-27",
+   "name": "الشرقية 46 / 27",
+   "file": "saudi/east-46-27.zip",
+   "size": 143133,
+   "sha256": "ce85e2a1714fdf9b6612255f2fd52eb52f8aa52cd8feb73a4a299730acbb8b67",
+   "box": [
+    45.733,
+    27.0626,
+    47.2501,
+    28.0835
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-46-28",
+   "name": "الشرقية 46 / 28",
+   "file": "saudi/east-46-28.zip",
+   "size": 338112,
+   "sha256": "a0f39114b3507c09c4038d4a2aa071061e699cb93f3a314adc5a4fc09a5b8686",
+   "box": [
+    45.733,
+    27.7165,
+    48.5829,
+    29.0636
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-46-29",
+   "name": "الشرقية 46 / 29",
+   "file": "saudi/east-46-29.zip",
+   "size": 56357,
+   "sha256": "4caf5aaa08e76c5e97ec84aafc514e797821deb03582246c39e75013f6e0310c",
+   "box": [
+    46.0467,
+    28.7855,
+    47.4448,
+    29.09
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-47-17",
+   "name": "الشرقية 47 / 17",
+   "file": "saudi/east-47-17.zip",
+   "size": 251043,
+   "sha256": "820e2d2951ec27726085f3cb76d0ac67c3188393b0b94bb0ad5f897cf0230cee",
+   "box": [
+    47.0182,
+    16.9535,
+    51.1343,
+    18.9307
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-47-18",
+   "name": "الشرقية 47 / 18",
+   "file": "saudi/east-47-18.zip",
+   "size": 185866,
+   "sha256": "cd417e1432609408589295a7f0a1b1c6b6bcc61f04850ed78f4ba5e21cec93f0",
+   "box": [
+    47.0633,
+    17.5323,
+    51.1343,
+    18.9307
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-47-24",
+   "name": "الشرقية 47 / 24",
+   "file": "saudi/east-47-24.zip",
+   "size": 53331,
+   "sha256": "65221ab295263a2a146834c43fed49e805b1c0948443c84c4b66a35d9715d654",
+   "box": [
+    47.6078,
+    24.214,
+    48.108,
+    25.0699
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-47-25",
+   "name": "الشرقية 47 / 25",
+   "file": "saudi/east-47-25.zip",
+   "size": 243206,
+   "sha256": "8b2ca05b1141935dabb5e384fc52110b403aed566c14636b759df2c324582f58",
+   "box": [
+    47.1826,
+    24.9394,
+    48.3772,
+    26.747
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-47-26",
+   "name": "الشرقية 47 / 26",
+   "file": "saudi/east-47-26.zip",
+   "size": 222979,
+   "sha256": "6d9493b408f3ecef50e587e55e064d9e60bf259282a4d0be6aa218ecead8cd1e",
+   "box": [
+    46.5788,
+    25.4344,
+    48.2672,
+    27.0679
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-47-27",
+   "name": "الشرقية 47 / 27",
+   "file": "saudi/east-47-27.zip",
+   "size": 403868,
+   "sha256": "5505de338898851b341948076d15d87b06525a5a6636d3ef3912ad4b282f4787",
+   "box": [
+    46.5788,
+    25.9562,
+    48.1862,
+    28.0453
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-47-28",
+   "name": "الشرقية 47 / 28",
+   "file": "saudi/east-47-28.zip",
+   "size": 115994,
+   "sha256": "0974674b673ae5accb9e51a7cc25a34baf7ce062f5a932b3b04b20a4bdd8da94",
+   "box": [
+    46.6029,
+    27.7217,
+    48.5829,
+    29.0321
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-47-29",
+   "name": "الشرقية 47 / 29",
+   "file": "saudi/east-47-29.zip",
+   "size": 7259,
+   "sha256": "b1f4afefe11af878f33f4c849b224d838f603abd8eb74af5a33106bdf54e75cc",
+   "box": [
+    47.0324,
+    28.966,
+    47.3848,
+    29.1123
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-48-17",
+   "name": "الشرقية 48 / 17",
+   "file": "saudi/east-48-17.zip",
+   "size": 64751,
+   "sha256": "5eb4d940f6f5c0896db29313ac800e972258e7ec3a9fb4d47e9219776fc7680d",
+   "box": [
+    47.0182,
+    16.9535,
+    48.1966,
+    18.2205
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-48-18",
+   "name": "الشرقية 48 / 18",
+   "file": "saudi/east-48-18.zip",
+   "size": 250079,
+   "sha256": "be8f64d9be725ddd82ac22404f36317fa59db70864659c5f12ea54eb9b67cfdd",
+   "box": [
+    47.0182,
+    16.9535,
+    51.1343,
+    18.9307
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-48-21",
+   "name": "الشرقية 48 / 21",
+   "file": "saudi/east-48-21.zip",
+   "size": 127024,
+   "sha256": "b37e9e6118e3920cde956707106be04b4219bba009d9d7ced28298c96563064a",
+   "box": [
+    48.1578,
+    21.3252,
+    49.2968,
+    24.1519
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-48-22",
+   "name": "الشرقية 48 / 22",
+   "file": "saudi/east-48-22.zip",
+   "size": 129164,
+   "sha256": "2e325d41311922625084d4d4b9121fed49fa939b3cf61e04c1255781d7f40531",
+   "box": [
+    48.1594,
+    21.3252,
+    49.2968,
+    24.1519
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-48-23",
+   "name": "الشرقية 48 / 23",
+   "file": "saudi/east-48-23.zip",
+   "size": 239754,
+   "sha256": "3863d86e34a1023f1893d7bf4a8f4dd1da7c167f5c9407f2b9c4c1892595ac88",
+   "box": [
+    48.0969,
+    21.3252,
+    49.2968,
+    24.1896
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-48-24",
+   "name": "الشرقية 48 / 24",
+   "file": "saudi/east-48-24.zip",
+   "size": 353684,
+   "sha256": "e3b6c775f915736dca788ee868d2295ba446d0cf8c68ca499f43e4383f1af53a",
+   "box": [
+    47.9239,
+    21.3252,
+    49.2968,
+    25.2423
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-48-25",
+   "name": "الشرقية 48 / 25",
+   "file": "saudi/east-48-25.zip",
+   "size": 364553,
+   "sha256": "ed485512437ddb87c3f8e472c2a34562d8fb82453695d0d8b0af1b55c74d12e3",
+   "box": [
+    47.9754,
+    24.7556,
+    49.2811,
+    26.1059
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-48-26",
+   "name": "الشرقية 48 / 26",
+   "file": "saudi/east-48-26.zip",
+   "size": 257083,
+   "sha256": "84c4d7392d3868d8ace45af55f6c0ce4c6242b854f9ad164bcd33d8072a55f1a",
+   "box": [
+    47.2132,
+    25.4344,
+    49.3211,
+    27.3064
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-48-27",
+   "name": "الشرقية 48 / 27",
+   "file": "saudi/east-48-27.zip",
+   "size": 439875,
+   "sha256": "faa98ede82df7ede68a9aec02d8f0bbe889d334d3b0e5d15be6cf48f71529cdd",
+   "box": [
+    47.8684,
+    26.7317,
+    49.084,
+    28.016
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-48-28",
+   "name": "الشرقية 48 / 28",
+   "file": "saudi/east-48-28.zip",
+   "size": 281862,
+   "sha256": "db7cbdd59450f45d9db5c6804b648a8df3ecf3c55b81dd5843ff83c2bf50b160",
+   "box": [
+    46.9626,
+    27.8139,
+    48.7911,
+    28.534
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-49-18",
+   "name": "الشرقية 49 / 18",
+   "file": "saudi/east-49-18.zip",
+   "size": 218949,
+   "sha256": "fa35104ffc2a5c234760de1938bef70d69fbafd810c76afafcdb9d75de0f0601",
+   "box": [
+    47.0633,
+    17.5323,
+    51.1343,
+    19.0232
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-49-19",
+   "name": "الشرقية 49 / 19",
+   "file": "saudi/east-49-19.zip",
+   "size": 44175,
+   "sha256": "1f166f62c28ce14688387b62eec26fa69495416a6890cb555678473540768aea",
+   "box": [
+    49.2685,
+    18.8132,
+    50.1019,
+    19.2511
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-49-20",
+   "name": "الشرقية 49 / 20",
+   "file": "saudi/east-49-20.zip",
+   "size": 100916,
+   "sha256": "578c76ae58f29258b5b0002c5ea9fd45b8452d405ef7bdb8be5d1c218b51a640",
+   "box": [
+    49.2968,
+    20.5566,
+    49.9937,
+    22.4762
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-49-21",
+   "name": "الشرقية 49 / 21",
+   "file": "saudi/east-49-21.zip",
+   "size": 239689,
+   "sha256": "7dd751a64f27db625cdeb8004478aa4946d10f721b5766430fbd963d6cefbc78",
+   "box": [
+    48.1594,
+    20.5566,
+    49.9937,
+    24.1519
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-49-22",
+   "name": "الشرقية 49 / 22",
+   "file": "saudi/east-49-22.zip",
+   "size": 173903,
+   "sha256": "393967a2f4734561a8c314a79b4b1872f0615bff1d8a97c1c5b26911dd98e6d6",
+   "box": [
+    48.9742,
+    20.5567,
+    49.9937,
+    23.2924
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-49-23",
+   "name": "الشرقية 49 / 23",
+   "file": "saudi/east-49-23.zip",
+   "size": 216035,
+   "sha256": "41946a4bb321dc00f2c73d9e51b5f2c965e4026af5f4abb1bccbc0cd1b045167",
+   "box": [
+    48.9256,
+    22.8167,
+    49.9058,
+    24.1659
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-49-24",
+   "name": "الشرقية 49 / 24",
+   "file": "saudi/east-49-24.zip",
+   "size": 369312,
+   "sha256": "33fb16ed18d85f1ec46784964cdbcdf4c417c066af3c580d4ae4c6ab59323c21",
+   "box": [
+    48.9214,
+    23.3614,
+    50.2101,
+    25.1466
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-49-25",
+   "name": "الشرقية 49 / 25",
+   "file": "saudi/east-49-25.zip",
+   "size": 1877740,
+   "sha256": "261f1cdb7a171a42a22fedf9e50a71b1f25a22cd277d57c1a89ec5425fe438e6",
+   "box": [
+    48.8566,
+    24.7264,
+    50.1545,
+    26.1455
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-49-26",
+   "name": "الشرقية 49 / 26",
+   "file": "saudi/east-49-26.zip",
+   "size": 1344206,
+   "sha256": "34a2a5a1c7b4e73fd65199686a5c228a3ac4eed88fd40c35160ad99670ed99ff",
+   "box": [
+    48.6692,
+    25.8387,
+    50.0463,
+    27.1058
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-49-27",
+   "name": "الشرقية 49 / 27",
+   "file": "saudi/east-49-27.zip",
+   "size": 763044,
+   "sha256": "cdb92a5af6e3b172effdd967e8c29a32b2419c030ca85615326fa012b2c1fb76",
+   "box": [
+    48.8761,
+    26.8341,
+    49.7253,
+    27.6048
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-50-18",
+   "name": "الشرقية 50 / 18",
+   "file": "saudi/east-50-18.zip",
+   "size": 204496,
+   "sha256": "bd5b22fd8c615c24fdd1474528f521e9ad9233904cba6184d1de47115b26fcd2",
+   "box": [
+    47.0633,
+    17.5323,
+    51.1343,
+    19.0743
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-50-19",
+   "name": "الشرقية 50 / 19",
+   "file": "saudi/east-50-19.zip",
+   "size": 22487,
+   "sha256": "59100e43e6d722e8474f96a2ce1c4ac52ee2681613543e4ed9bd3e6045638217",
+   "box": [
+    49.9472,
+    18.9772,
+    50.1702,
+    19.1496
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-50-20",
+   "name": "الشرقية 50 / 20",
+   "file": "saudi/east-50-20.zip",
+   "size": 133594,
+   "sha256": "eecda1802da98945c987359482f6b9ade237a69b31723330a28127bbad20fb35",
+   "box": [
+    50.1354,
+    20.3694,
+    51.2662,
+    23.1607
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-50-21",
+   "name": "الشرقية 50 / 21",
+   "file": "saudi/east-50-21.zip",
+   "size": 149587,
+   "sha256": "0bbc69d9479387d701a4ff36ae2112b384b8b5733c34953936add4b02b5fe931",
+   "box": [
+    50.1354,
+    20.3694,
+    51.2662,
+    23.1607
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-50-22",
+   "name": "الشرقية 50 / 22",
+   "file": "saudi/east-50-22.zip",
+   "size": 124746,
+   "sha256": "2e976bf2054eaa7b69812867a4afc2eb82c68760a75de63af8ffbf01f4500b14",
+   "box": [
+    50.1354,
+    20.3694,
+    51.2662,
+    23.1607
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-50-23",
+   "name": "الشرقية 50 / 23",
+   "file": "saudi/east-50-23.zip",
+   "size": 127364,
+   "sha256": "abfcc55707c8076fa56da5ac567e2a3424f843342c67a7f6eb4e38354d42fe8c",
+   "box": [
+    50.1313,
+    20.3694,
+    51.2662,
+    23.1727
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-50-24",
+   "name": "الشرقية 50 / 24",
+   "file": "saudi/east-50-24.zip",
+   "size": 254239,
+   "sha256": "0e3a832c5b1d3ef956b4a41d8c6dcdc3fc427e7ed8ffaf9c777d297d96f64ee6",
+   "box": [
+    49.7108,
+    24.128,
+    51.302,
+    25.0614
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-50-25",
+   "name": "الشرقية 50 / 25",
+   "file": "saudi/east-50-25.zip",
+   "size": 326974,
+   "sha256": "86516fe0f3f05f1bb7e0014455ce129e230bc77ab94719d9f3818c32fc5ee966",
+   "box": [
+    49.572,
+    24.6435,
+    50.5678,
+    25.9953
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-50-26",
+   "name": "الشرقية 50 / 26",
+   "file": "saudi/east-50-26.zip",
+   "size": 2283792,
+   "sha256": "22a3d60ffde431294325f9134a57577c8c4b8a471418e35a361f1b42945f995a",
+   "box": [
+    49.8108,
+    26.0212,
+    50.2387,
+    26.8727
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-51-18",
+   "name": "الشرقية 51 / 18",
+   "file": "saudi/east-51-18.zip",
+   "size": 294756,
+   "sha256": "f80d2a021ace5296d39f750b91354c8c36cb446bdc50a8eb3bc0f3b460489a74",
+   "box": [
+    47.0633,
+    17.5323,
+    53.0001,
+    19.3968
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-51-19",
+   "name": "الشرقية 51 / 19",
+   "file": "saudi/east-51-19.zip",
+   "size": 67518,
+   "sha256": "9bd5d7d14adee0812bfb31a4a83d2ae13f6720a1955915c22c3a0063b0f77f02",
+   "box": [
+    51.577,
+    18.935,
+    53.0001,
+    19.3968
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-51-20",
+   "name": "الشرقية 51 / 20",
+   "file": "saudi/east-51-20.zip",
+   "size": 126333,
+   "sha256": "4db268398b2028ea8337d4358a2f593c2748caa57b9ae9f33b108b8511301f11",
+   "box": [
+    50.1354,
+    20.3694,
+    51.2662,
+    23.1607
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-51-21",
+   "name": "الشرقية 51 / 21",
+   "file": "saudi/east-51-21.zip",
+   "size": 140789,
+   "sha256": "832e55f148d6025322565cda095a7fbdb43da50a94ec00ff40fc65d0cc089ae8",
+   "box": [
+    50.1354,
+    20.3694,
+    51.2662,
+    23.1607
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-51-22",
+   "name": "الشرقية 51 / 22",
+   "file": "saudi/east-51-22.zip",
+   "size": 154085,
+   "sha256": "b5e98c4719002c9393d433a90833a82ce59b7184d7bc1103925b429f290367a2",
+   "box": [
+    51.3028,
+    22.6298,
+    53.5601,
+    24.129
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-51-23",
+   "name": "الشرقية 51 / 23",
+   "file": "saudi/east-51-23.zip",
+   "size": 351957,
+   "sha256": "f6139c23462ce3cb44dbb73f6842a67fa1ec7eb985a2109320c3a24ec013cfc4",
+   "box": [
+    51.2986,
+    22.2497,
+    55.5033,
+    24.129
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-51-24",
+   "name": "الشرقية 51 / 24",
+   "file": "saudi/east-51-24.zip",
+   "size": 476052,
+   "sha256": "c491733f1c2b5986599a359475cdc833e56b889c92b5d70e36cc2600e40b24c0",
+   "box": [
+    50.8223,
+    22.2497,
+    55.5033,
+    24.7261
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-52-19",
+   "name": "الشرقية 52 / 19",
+   "file": "saudi/east-52-19.zip",
+   "size": 79172,
+   "sha256": "ec3b92e27325cec211cca75ec1a2d103f7ab9b8e562688554cf8e832caa6c5fa",
+   "box": [
+    51.599,
+    18.935,
+    53.0001,
+    19.3968
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-52-22",
+   "name": "الشرقية 52 / 22",
+   "file": "saudi/east-52-22.zip",
+   "size": 354508,
+   "sha256": "656ba64281049f78049c9b0530131d285cda78d5fe6636457b2e4a4bd546291c",
+   "box": [
+    51.3028,
+    22.2497,
+    55.5033,
+    24.129
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-52-23",
+   "name": "الشرقية 52 / 23",
+   "file": "saudi/east-52-23.zip",
+   "size": 191733,
+   "sha256": "459307e3f26cbab8fa92af7c9cd9ca37864454d760792ef3b7e8221f5bc7a51c",
+   "box": [
+    51.5951,
+    22.2497,
+    55.5033,
+    24.1202
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-53-19",
+   "name": "الشرقية 53 / 19",
+   "file": "saudi/east-53-19.zip",
+   "size": 207038,
+   "sha256": "7e88a09a630a782842b9482b961d25de18d17137144b982fd5a7af723673fd9b",
+   "box": [
+    51.599,
+    18.935,
+    55.6621,
+    22.2494
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-53-21",
+   "name": "الشرقية 53 / 21",
+   "file": "saudi/east-53-21.zip",
+   "size": 5906,
+   "sha256": "1b3c7970394af644722c1f448ec65f8d0c0e258d400679c77ad6b0eb4e623909",
+   "box": [
+    53.3729,
+    21.6697,
+    53.3764,
+    21.6736
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-53-22",
+   "name": "الشرقية 53 / 22",
+   "file": "saudi/east-53-22.zip",
+   "size": 408387,
+   "sha256": "336a274ed6b86d84706f07abcd9a3562593d7203f1ce1b975badf3fe0b22d673",
+   "box": [
+    51.3028,
+    22.2497,
+    55.5033,
+    24.129
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-54-19",
+   "name": "الشرقية 54 / 19",
+   "file": "saudi/east-54-19.zip",
+   "size": 162412,
+   "sha256": "5829d5293f502f5a1f97a5cd0d1d688635e3f6ff09600b798b43731de5f3c4a5",
+   "box": [
+    53.1086,
+    19.4267,
+    55.6621,
+    22.2494
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-54-20",
+   "name": "الشرقية 54 / 20",
+   "file": "saudi/east-54-20.zip",
+   "size": 152513,
+   "sha256": "bfbc4064f062872bf3aefeee2c5716fcb13febea6362235cd8eb857db2d0e075",
+   "box": [
+    53.1086,
+    19.4267,
+    55.6621,
+    22.2494
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-54-22",
+   "name": "الشرقية 54 / 22",
+   "file": "saudi/east-54-22.zip",
+   "size": 312207,
+   "sha256": "156a12230fffb14de60714f6e04fa38666367b22876f716608e17014ed9dda4c",
+   "box": [
+    51.5951,
+    22.0672,
+    55.5033,
+    24.1192
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-55-20",
+   "name": "الشرقية 55 / 20",
+   "file": "saudi/east-55-20.zip",
+   "size": 151755,
+   "sha256": "e3e9dab57ce4d72a2286633d2e5eda272584532e66df71711c8fb88753f22d7a",
+   "box": [
+    53.1086,
+    19.4267,
+    55.6621,
+    22.2494
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-55-21",
+   "name": "الشرقية 55 / 21",
+   "file": "saudi/east-55-21.zip",
+   "size": 137762,
+   "sha256": "b021fcb9e856b289cfd88ff1302b8d29711dca3f408b679c04764159fbd41d00",
+   "box": [
+    53.1086,
+    19.4267,
+    55.6621,
+    22.2494
+   ],
+   "region": "east"
+  },
+  {
+   "id": "east-55-22",
+   "name": "الشرقية 55 / 22",
+   "file": "saudi/east-55-22.zip",
+   "size": 358703,
+   "sha256": "789cca75b7b45f7b44abbabfa7ff7ad04221e6ef03303d7195f734a3adae2554",
+   "box": [
+    51.5951,
+    19.4267,
+    55.6621,
+    24.1192
+   ],
+   "region": "east"
+  },
+  {
+   "id": "west-36-26",
+   "name": "مكة المكرمة 36 / 26",
+   "file": "saudi/west-36-26.zip",
+   "size": 32957,
+   "sha256": "955c6773e39a42acc24782250dd2cbf6b867415db41e7e46a59305abb5b127a7",
+   "box": [
+    36.8254,
+    26.6835,
+    37.3093,
+    27.291
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-36-27",
+   "name": "مكة المكرمة 36 / 27",
+   "file": "saudi/west-36-27.zip",
+   "size": 80608,
+   "sha256": "1752b56ad1748ed422b6c94be7fd95db411d52c60af9b3c2e57e356ec0d5113d",
+   "box": [
+    36.4038,
+    26.8508,
+    37.0578,
+    28.3479
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-37-24",
+   "name": "مكة المكرمة 37 / 24",
+   "file": "saudi/west-37-24.zip",
+   "size": 198443,
+   "sha256": "e09f0323b771e010dd09cafdb4bb4b0579cae2f8cd9213c7c42a0ed8ed0e8d5a",
+   "box": [
+    37.3026,
+    24.0724,
+    38.0751,
+    25.0615
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-37-25",
+   "name": "مكة المكرمة 37 / 25",
+   "file": "saudi/west-37-25.zip",
+   "size": 88516,
+   "sha256": "cfc18f929af3f74830644bae373a3c3f0a438edb89dd395384eae16c7ddac752",
+   "box": [
+    37.2316,
+    24.9542,
+    38.3526,
+    25.9512
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-37-26",
+   "name": "مكة المكرمة 37 / 26",
+   "file": "saudi/west-37-26.zip",
+   "size": 397799,
+   "sha256": "b149345e1e334f67ed88489a0b030daad91db1c407186f0ccbae6916f4cf4fe4",
+   "box": [
+    36.9051,
+    25.9652,
+    38.7741,
+    27.1386
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-37-27",
+   "name": "مكة المكرمة 37 / 27",
+   "file": "saudi/west-37-27.zip",
+   "size": 112728,
+   "sha256": "97e1a14b32b360661b035ceddfd88d4b3802975d838f78908163388e0d963f34",
+   "box": [
+    36.8254,
+    26.7089,
+    37.8879,
+    27.6229
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-38-21",
+   "name": "مكة المكرمة 38 / 21",
+   "file": "saudi/west-38-21.zip",
+   "size": 28678,
+   "sha256": "0a4dc5a82020e15f6b45e7817a39b09c78558bd3005282eee2ebef3ccbf484b7",
+   "box": [
+    38.944,
+    21.8355,
+    39.1212,
+    22.0326
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-38-22",
+   "name": "مكة المكرمة 38 / 22",
+   "file": "saudi/west-38-22.zip",
+   "size": 67392,
+   "sha256": "6f0dbcf6fbe878b110e464e6b9cc4f1a48102a37d8a7b6a1c8f46d89c9d3b361",
+   "box": [
+    38.8427,
+    21.9879,
+    39.0751,
+    23.0996
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-38-23",
+   "name": "مكة المكرمة 38 / 23",
+   "file": "saudi/west-38-23.zip",
+   "size": 423027,
+   "sha256": "a488adb81fe8da9c15db6ec9d0aa989f6a84c907a00e3448be767c2486cee765",
+   "box": [
+    38.1588,
+    22.8299,
+    39.1057,
+    24.0354
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-38-24",
+   "name": "مكة المكرمة 38 / 24",
+   "file": "saudi/west-38-24.zip",
+   "size": 853579,
+   "sha256": "1348b2d81b7e85beeea34ce229f70bc880c865e74449ff247fc0d97a593f9594",
+   "box": [
+    37.3025,
+    23.8686,
+    39.2617,
+    25.0821
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-38-25",
+   "name": "مكة المكرمة 38 / 25",
+   "file": "saudi/west-38-25.zip",
+   "size": 338602,
+   "sha256": "0ad367380255110028d8eae442337b44d4012cbcffd703c8e5c9f77bbfa10375",
+   "box": [
+    37.8832,
+    24.7651,
+    39.0098,
+    26.2057
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-38-26",
+   "name": "مكة المكرمة 38 / 26",
+   "file": "saudi/west-38-26.zip",
+   "size": 225006,
+   "sha256": "f562ffa127d0893aededebb629986dbeb1076d2eb1933be55bff5ef2e70e2dc9",
+   "box": [
+    37.8473,
+    25.9526,
+    39.3578,
+    27.0251
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-39-20",
+   "name": "مكة المكرمة 39 / 20",
+   "file": "saudi/west-39-20.zip",
+   "size": 277585,
+   "sha256": "7d1494f92dd6289df774d98d5a4a34366ddb770fb2fc57fe19186f489ef23885",
+   "box": [
+    39.1873,
+    20.1676,
+    40.1954,
+    21.3153
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-39-21",
+   "name": "مكة المكرمة 39 / 21",
+   "file": "saudi/west-39-21.zip",
+   "size": 5547291,
+   "sha256": "bb7599876c9c5de7b41cada6408dafa15a08a8e11729ba2edf55986dbc2c64d9",
+   "box": [
+    38.9602,
+    20.7499,
+    40.7318,
+    22.2097
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-39-22",
+   "name": "مكة المكرمة 39 / 22",
+   "file": "saudi/west-39-22.zip",
+   "size": 982669,
+   "sha256": "a80ba63756f18dc24c7f0830e79d230c8a7ed725ec7ea88c1a1ef01f52314dc9",
+   "box": [
+    38.914,
+    21.9604,
+    40.3902,
+    23.0996
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-39-23",
+   "name": "مكة المكرمة 39 / 23",
+   "file": "saudi/west-39-23.zip",
+   "size": 518749,
+   "sha256": "adadd3263711a5733c743e8b0fa2c80d8b269740ca686668e7d43bc9a9be1da4",
+   "box": [
+    38.8972,
+    22.8085,
+    40.2886,
+    24.0642
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-39-24",
+   "name": "مكة المكرمة 39 / 24",
+   "file": "saudi/west-39-24.zip",
+   "size": 2017503,
+   "sha256": "db4f58ac09dc6b3365ee8278d9f8b32fff0467e49c41de233e17831eaef889ee",
+   "box": [
+    38.8868,
+    23.9394,
+    40.3149,
+    25.0321
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-39-25",
+   "name": "مكة المكرمة 39 / 25",
+   "file": "saudi/west-39-25.zip",
+   "size": 256447,
+   "sha256": "bfb48694373fbc8b68775fbf6d680934da47c09cc3f98dff4344dc9461efed7e",
+   "box": [
+    38.4925,
+    24.7482,
+    40.1119,
+    26.1493
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-39-26",
+   "name": "مكة المكرمة 39 / 26",
+   "file": "saudi/west-39-26.zip",
+   "size": 161628,
+   "sha256": "6510655b0ef9280e59b329e9cf490f3c519260aff3eb22c68b50ab0a151adfa1",
+   "box": [
+    38.4925,
+    25.7163,
+    40.4604,
+    26.8173
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-40-19",
+   "name": "مكة المكرمة 40 / 19",
+   "file": "saudi/west-40-19.zip",
+   "size": 99056,
+   "sha256": "61184b92d0d61f29aa333567707d32bba38d9ec3c8903f9c1a9261c3e9c5589f",
+   "box": [
+    40.2871,
+    19.4051,
+    41.0415,
+    20.1535
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-40-20",
+   "name": "مكة المكرمة 40 / 20",
+   "file": "saudi/west-40-20.zip",
+   "size": 595434,
+   "sha256": "d28c9a7a3415880572323fb09b3d1827e55f34ef866a722ff4bdb7d63fe24edc",
+   "box": [
+    39.8698,
+    19.9156,
+    41.035,
+    21.1632
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-40-21",
+   "name": "مكة المكرمة 40 / 21",
+   "file": "saudi/west-40-21.zip",
+   "size": 2073849,
+   "sha256": "49dd593d743e16e91a0d677a1426879d66b2a37401247525d91182dd4778d131",
+   "box": [
+    39.915,
+    20.9456,
+    41.1785,
+    22.1869
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-40-22",
+   "name": "مكة المكرمة 40 / 22",
+   "file": "saudi/west-40-22.zip",
+   "size": 347918,
+   "sha256": "7341ff691651b68338d141548c29e34367ba682e0047b4ed00e6a05d3bf568fc",
+   "box": [
+    39.7601,
+    21.766,
+    41.1338,
+    23.1217
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-40-23",
+   "name": "مكة المكرمة 40 / 23",
+   "file": "saudi/west-40-23.zip",
+   "size": 337756,
+   "sha256": "ddd00b91969b310ad9415d0319842b8dc14dfea1fa556be90d5f921120243462",
+   "box": [
+    39.568,
+    22.8639,
+    41.1168,
+    24.0946
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-40-24",
+   "name": "مكة المكرمة 40 / 24",
+   "file": "saudi/west-40-24.zip",
+   "size": 469840,
+   "sha256": "84b3faabdb0939caa6432d45c031c0a56c6fafb81ca6100d97defa6260e46ed8",
+   "box": [
+    39.8463,
+    23.6651,
+    41.2669,
+    25.376
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-40-25",
+   "name": "مكة المكرمة 40 / 25",
+   "file": "saudi/west-40-25.zip",
+   "size": 179229,
+   "sha256": "d3edbb60f375959422d4732722ead897cbf999431d3a6804f1eb9c475603c08b",
+   "box": [
+    39.7168,
+    24.925,
+    41.1145,
+    25.9708
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-41-18",
+   "name": "مكة المكرمة 41 / 18",
+   "file": "saudi/west-41-18.zip",
+   "size": 276224,
+   "sha256": "b064e4a607e955788ebfa22fbddb1520a9eefd32a3202b1d0c92fa04b29f87ea",
+   "box": [
+    41.1423,
+    18.1068,
+    41.9073,
+    19.056
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-41-19",
+   "name": "مكة المكرمة 41 / 19",
+   "file": "saudi/west-41-19.zip",
+   "size": 639818,
+   "sha256": "52bc52dee11d03f812dc1195cc37cb5a968de905f405184ebbe84ee2a64ca507",
+   "box": [
+    40.9485,
+    18.9412,
+    41.911,
+    19.8529
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-41-20",
+   "name": "مكة المكرمة 41 / 20",
+   "file": "saudi/west-41-20.zip",
+   "size": 243530,
+   "sha256": "ab5547eadd5974463c80683def3d190b0ad4ad7bbe395bc67194d208f64670ee",
+   "box": [
+    40.9625,
+    20.2047,
+    42.1437,
+    21.0717
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-41-21",
+   "name": "مكة المكرمة 41 / 21",
+   "file": "saudi/west-41-21.zip",
+   "size": 323156,
+   "sha256": "729c036fc8a042790a0906909514caaf8d4c9da57c6aaf50de3d702ba16ecc17",
+   "box": [
+    40.861,
+    20.7742,
+    42.4587,
+    22.0809
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-41-22",
+   "name": "مكة المكرمة 41 / 22",
+   "file": "saudi/west-41-22.zip",
+   "size": 289058,
+   "sha256": "97c2e65fcf5d6b02444391bee6cb4eccb566c7435e9179a15546a29be7b538e9",
+   "box": [
+    40.7655,
+    21.9183,
+    42.0356,
+    23.6712
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-41-23",
+   "name": "مكة المكرمة 41 / 23",
+   "file": "saudi/west-41-23.zip",
+   "size": 190438,
+   "sha256": "d7f251143ad58083906057a0241325c7ca865a4ab4447d568f36bc6c7b595d8a",
+   "box": [
+    40.906,
+    22.4359,
+    42.3571,
+    24.2081
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-41-24",
+   "name": "مكة المكرمة 41 / 24",
+   "file": "saudi/west-41-24.zip",
+   "size": 478506,
+   "sha256": "531c3919927a8db85e699d8660448e1b12df8db2f4b90a4316b9c72aef9d3a5f",
+   "box": [
+    40.0773,
+    23.7193,
+    43.377,
+    25.4396
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-41-25",
+   "name": "مكة المكرمة 41 / 25",
+   "file": "saudi/west-41-25.zip",
+   "size": 167909,
+   "sha256": "bffed9dd1dec1312674b6e956033c3582619d041a39e8f56528695dc35c0508f",
+   "box": [
+    40.6448,
+    24.7625,
+    42.0055,
+    25.5695
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-42-20",
+   "name": "مكة المكرمة 42 / 20",
+   "file": "saudi/west-42-20.zip",
+   "size": 107243,
+   "sha256": "01642df1a927ec7bedf6ff2dc6372c9428b3cf3effd540a769d336f555176392",
+   "box": [
+    41.9185,
+    20.5133,
+    42.9043,
+    21.1011
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-42-21",
+   "name": "مكة المكرمة 42 / 21",
+   "file": "saudi/west-42-21.zip",
+   "size": 308622,
+   "sha256": "1ad6c83a7478e21aa00a2b7f4453f2c86334daeef9f70fa641ee28d86e21c6cd",
+   "box": [
+    41.7431,
+    20.9514,
+    43.2234,
+    22.1349
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-42-22",
+   "name": "مكة المكرمة 42 / 22",
+   "file": "saudi/west-42-22.zip",
+   "size": 181502,
+   "sha256": "87f2cf3e27fe053bd5256776fb491e14862561880c5a47466f21b0787034627a",
+   "box": [
+    41.7505,
+    21.9566,
+    43.3025,
+    23.0022
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-42-23",
+   "name": "مكة المكرمة 42 / 23",
+   "file": "saudi/west-42-23.zip",
+   "size": 13127,
+   "sha256": "0a2faff44542e71e5a7da68e6cdffa3ee298abd6f81fcd8498ec0d0cc4ccd9b9",
+   "box": [
+    41.9311,
+    22.9837,
+    42.3724,
+    23.8198
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-42-24",
+   "name": "مكة المكرمة 42 / 24",
+   "file": "saudi/west-42-24.zip",
+   "size": 146889,
+   "sha256": "656eb1f5352189a1bab12a320bbd4ed819d54f3d6146d4e809ecdbef16140aef",
+   "box": [
+    41.0367,
+    24.0925,
+    43.377,
+    25.022
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-43-20",
+   "name": "مكة المكرمة 43 / 20",
+   "file": "saudi/west-43-20.zip",
+   "size": 72958,
+   "sha256": "29437d24cb9627280a35351de313a94cf6afb30e714d1340871da7e85f4faec7",
+   "box": [
+    43.2518,
+    20.4705,
+    44.5422,
+    21.0416
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-43-21",
+   "name": "مكة المكرمة 43 / 21",
+   "file": "saudi/west-43-21.zip",
+   "size": 103293,
+   "sha256": "2d44a33c2a2e26439866bfcd07391a7d31be0f63ffb53c9d826030a91d7dcece",
+   "box": [
+    42.9841,
+    20.4705,
+    44.5422,
+    21.2237
+   ],
+   "region": "west"
+  },
+  {
+   "id": "west-43-22",
+   "name": "مكة المكرمة 43 / 22",
+   "file": "saudi/west-43-22.zip",
+   "size": 32938,
+   "sha256": "780167b8ef2e5c64a8bf8d255aae371b6f8681090e44f98664b13b6428eb811c",
+   "box": [
+    42.6446,
+    22.2657,
+    43.3025,
+    22.9188
+   ],
+   "region": "west"
+  },
+  {
+   "id": "south-40-19",
+   "name": "عسير 40 / 19",
+   "file": "saudi/south-40-19.zip",
+   "size": 34095,
+   "sha256": "02863e082c9f0417b183b0fc4d9f36879d68a22c2b43d156e1fb8d6f9d842a13",
+   "box": [
+    40.7704,
+    19.4816,
+    41.048,
+    20.1168
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-40-20",
+   "name": "عسير 40 / 20",
+   "file": "saudi/south-40-20.zip",
+   "size": 23358,
+   "sha256": "b9208b462f88cadc0d2d6c594a8e570670f2a48b987ec80fb598d718f2934cf9",
+   "box": [
+    40.7616,
+    19.9156,
+    41.0172,
+    20.184
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-41-16",
+   "name": "عسير 41 / 16",
+   "file": "saudi/south-41-16.zip",
+   "size": 44031,
+   "sha256": "71c3c0ed5252a1b268d042c0d1f0d6b8a5b42153cf30843f571e7362fd3e99a3",
+   "box": [
+    41.8037,
+    16.6515,
+    42.0912,
+    16.9466
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-41-17",
+   "name": "عسير 41 / 17",
+   "file": "saudi/south-41-17.zip",
+   "size": 76023,
+   "sha256": "7d50f07f0a274bed5f45eef894fad2d16ba10f9e14a4d4a6618739a0efc3680f",
+   "box": [
+    41.6385,
+    17.7039,
+    42.0358,
+    18.0588
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-41-18",
+   "name": "عسير 41 / 18",
+   "file": "saudi/south-41-18.zip",
+   "size": 315096,
+   "sha256": "95503b2f23ac0007815de857b6f5ba417806230521ba6c5b65adb0550e2d78e7",
+   "box": [
+    41.3233,
+    17.9303,
+    42.0432,
+    19.0864
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-41-19",
+   "name": "عسير 41 / 19",
+   "file": "saudi/south-41-19.zip",
+   "size": 1305371,
+   "sha256": "58865ffbcb3e5d50d7e510153babb6ef38fd35e82dcd2a7b7ec9c112d83b81c8",
+   "box": [
+    40.9485,
+    18.9412,
+    42.2082,
+    20.103
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-41-20",
+   "name": "عسير 41 / 20",
+   "file": "saudi/south-41-20.zip",
+   "size": 912851,
+   "sha256": "8b763400630bc78aac2f349c256fa22594a48f70a0bea0613f0efd841166e5b0",
+   "box": [
+    40.9873,
+    19.8592,
+    42.2704,
+    20.8113
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-42-16",
+   "name": "عسير 42 / 16",
+   "file": "saudi/south-42-16.zip",
+   "size": 1320971,
+   "sha256": "edc6e7fcb4dffa545bbdbabe1421d239db09698585058aeb1e7a73b57c0a8498",
+   "box": [
+    41.8262,
+    16.3836,
+    43.1188,
+    17.1068
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-42-17",
+   "name": "عسير 42 / 17",
+   "file": "saudi/south-42-17.zip",
+   "size": 1650274,
+   "sha256": "e64666200dfd7fb2e40b067ab66774c5a999a41cc015e30d8b6880117644ce11",
+   "box": [
+    41.9407,
+    16.9764,
+    43.0412,
+    18.032
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-42-18",
+   "name": "عسير 42 / 18",
+   "file": "saudi/south-42-18.zip",
+   "size": 2766176,
+   "sha256": "e8691c8c855a8e50b22a172a1680eeaf1a54241af209130cfe6710bf5a02b51d",
+   "box": [
+    41.9648,
+    17.7645,
+    43.102,
+    19.1924
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-42-19",
+   "name": "عسير 42 / 19",
+   "file": "saudi/south-42-19.zip",
+   "size": 754837,
+   "sha256": "f6bfbd3b821a8574f91181ec78baa4498354cbe3f471b3133ccbe5d26ea41c52",
+   "box": [
+    41.9472,
+    18.9172,
+    43.0536,
+    20.1148
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-42-20",
+   "name": "عسير 42 / 20",
+   "file": "saudi/south-42-20.zip",
+   "size": 368342,
+   "sha256": "39386fd403eca9dd15478aebcfd0eea3d121ab702c2af4446ec7907960dc5830",
+   "box": [
+    41.9185,
+    19.9534,
+    43.0438,
+    20.6514
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-43-16",
+   "name": "عسير 43 / 16",
+   "file": "saudi/south-43-16.zip",
+   "size": 324850,
+   "sha256": "d1a45feb16d86de6a4dd39203580fe5590026fb6cc604a4592e784f26c6adf38",
+   "box": [
+    42.9438,
+    16.5242,
+    43.2502,
+    17.0187
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-43-17",
+   "name": "عسير 43 / 17",
+   "file": "saudi/south-43-17.zip",
+   "size": 1453219,
+   "sha256": "cb888ff34d628ccf0b37e76ae3dfa1929248423f6f29aa137eca5195ec976f12",
+   "box": [
+    42.8649,
+    16.953,
+    44.0648,
+    18.2372
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-43-18",
+   "name": "عسير 43 / 18",
+   "file": "saudi/south-43-18.zip",
+   "size": 676979,
+   "sha256": "825241fa83e6d2bfdbd2134a6d07d465b95836aba653a2a88e3e97dad03567ab",
+   "box": [
+    42.8589,
+    17.9563,
+    44.0538,
+    19.1316
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-43-19",
+   "name": "عسير 43 / 19",
+   "file": "saudi/south-43-19.zip",
+   "size": 344198,
+   "sha256": "98f65f4b1bd3ad0abe59fb4fc35c579572be595b3ac6a6410012fbb5951bea0f",
+   "box": [
+    42.6764,
+    18.7276,
+    44.2782,
+    19.9465
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-43-20",
+   "name": "عسير 43 / 20",
+   "file": "saudi/south-43-20.zip",
+   "size": 109059,
+   "sha256": "203a6ff1506689bdfc4d91619453d6ad39d2818ad3e101aca495b9e8e6d56567",
+   "box": [
+    42.99,
+    20.3747,
+    44.5422,
+    21.0416
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-44-17",
+   "name": "عسير 44 / 17",
+   "file": "saudi/south-44-17.zip",
+   "size": 858434,
+   "sha256": "904e71737a0d61b35e91463a020ae32559084e8e5c9766afe88e897a8105a6ef",
+   "box": [
+    43.9173,
+    17.3696,
+    45.183,
+    18.285
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-44-18",
+   "name": "عسير 44 / 18",
+   "file": "saudi/south-44-18.zip",
+   "size": 354113,
+   "sha256": "c02661bdea3bf731f8f896faa3809acb9aba73021f295f987cae9e1e0cc0a868",
+   "box": [
+    43.7776,
+    17.8383,
+    45.0158,
+    19.2385
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-44-19",
+   "name": "عسير 44 / 19",
+   "file": "saudi/south-44-19.zip",
+   "size": 53832,
+   "sha256": "c445583abea2819cd7ebf08f52c4f289d59f14509981aaf78d9d38f1242311f4",
+   "box": [
+    43.9588,
+    18.9265,
+    44.2782,
+    20.0097
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-44-20",
+   "name": "عسير 44 / 20",
+   "file": "saudi/south-44-20.zip",
+   "size": 51229,
+   "sha256": "13704198ac3d5f24a7ab79d0e4bf6e50fc897e4aa5cee1a2a67b08b9959cf68f",
+   "box": [
+    43.5827,
+    19.9445,
+    44.5422,
+    21.0416
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-45-17",
+   "name": "عسير 45 / 17",
+   "file": "saudi/south-45-17.zip",
+   "size": 248930,
+   "sha256": "57bb68bf95b9e0a193398a08391e89f172299b273658af64cadd1920f26d0974",
+   "box": [
+    44.7085,
+    16.9535,
+    47.0159,
+    18.8629
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-45-18",
+   "name": "عسير 45 / 18",
+   "file": "saudi/south-45-18.zip",
+   "size": 100473,
+   "sha256": "7657dffb953aaacea54a7789220ba25be73613b4e360f5a26bce9a00e6c838d9",
+   "box": [
+    44.9784,
+    17.4111,
+    46.3873,
+    19.0413
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-45-19",
+   "name": "عسير 45 / 19",
+   "file": "saudi/south-45-19.zip",
+   "size": 12510,
+   "sha256": "1344bce7198a72e200915d5096c9b52a3fa6874a779e7533c935eab0fa6c0d26",
+   "box": [
+    45.0651,
+    18.9535,
+    45.1387,
+    19.2992
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-46-16",
+   "name": "عسير 46 / 16",
+   "file": "saudi/south-46-16.zip",
+   "size": 32933,
+   "sha256": "92099118c7a88be35b87b18d102f38dfe8ecbd6fc604d367639834f0455b57cf",
+   "box": [
+    45.9596,
+    16.9535,
+    47.0159,
+    17.2863
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-46-17",
+   "name": "عسير 46 / 17",
+   "file": "saudi/south-46-17.zip",
+   "size": 175828,
+   "sha256": "bb86c99e95072d480a8f07a84cab017553c1d6b2809f0d151b1395d9d4cf61cb",
+   "box": [
+    45.1096,
+    16.9535,
+    47.0632,
+    18.8629
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-47-16",
+   "name": "عسير 47 / 16",
+   "file": "saudi/south-47-16.zip",
+   "size": 113651,
+   "sha256": "4dc9a057d9ad19c4e6ee4a7b6a53d0cb764a4b768b6d5d76dd05c8f9d64b73ba",
+   "box": [
+    45.9596,
+    16.9165,
+    48.1966,
+    18.2205
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-47-17",
+   "name": "عسير 47 / 17",
+   "file": "saudi/south-47-17.zip",
+   "size": 418846,
+   "sha256": "3fd981da57e106f039d923ca06a86ee7892692a745db7c8be26d6b2cd6ec938e",
+   "box": [
+    46.7266,
+    16.9165,
+    51.1343,
+    18.9307
+   ],
+   "region": "south"
+  },
+  {
+   "id": "south-47-18",
+   "name": "عسير 47 / 18",
+   "file": "saudi/south-47-18.zip",
+   "size": 181784,
+   "sha256": "cccc6abb334c0859de3713502b3cbd6f894121fa3b77ff44259f78e491d4c2cf",
+   "box": [
+    47.0633,
+    17.5323,
+    51.1343,
+    18.9307
+   ],
+   "region": "south"
+  },
+  {
+   "id": "north-34-27",
+   "name": "تبوك 34 / 27",
+   "file": "saudi/north-34-27.zip",
+   "size": 2006,
+   "sha256": "61d903d8de4825ff4e852c5540b5b4914e2556b9b64f20d460850c8ff3d4c984",
+   "box": [
+    34.5398,
+    27.9914,
+    34.5474,
+    28.0103
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-34-28",
+   "name": "تبوك 34 / 28",
+   "file": "saudi/north-34-28.zip",
+   "size": 178596,
+   "sha256": "5f95c45a733a3d51fcbff40d46a0c12c29963b8eaa1cc8c45df8005d4534d8dc",
+   "box": [
+    34.5398,
+    27.9914,
+    35.0616,
+    29.1663
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-34-29",
+   "name": "تبوك 34 / 29",
+   "file": "saudi/north-34-29.zip",
+   "size": 133836,
+   "sha256": "39f47300b02c00ae552d500e42c9bc26878cb66bfac3d0e5a2a2be4da443ddcd",
+   "box": [
+    34.8492,
+    28.9572,
+    35.4379,
+    29.3834
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-35-27",
+   "name": "تبوك 35 / 27",
+   "file": "saudi/north-35-27.zip",
+   "size": 272929,
+   "sha256": "f321c734fe8f6f9650b9132fdde5ed2ed79b161fc0650d688b150d7742044760",
+   "box": [
+    35.1579,
+    27.0529,
+    36.3278,
+    28.0296
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-35-28",
+   "name": "تبوك 35 / 28",
+   "file": "saudi/north-35-28.zip",
+   "size": 469444,
+   "sha256": "b692f3aa74c6f0042567446cd060c0659e6caa62331f14d94101a00976ca2f02",
+   "box": [
+    34.873,
+    27.9511,
+    36.2759,
+    29.2061
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-35-29",
+   "name": "تبوك 35 / 29",
+   "file": "saudi/north-35-29.zip",
+   "size": 115076,
+   "sha256": "ada80829b9af9dd9a5fae3880f016a70dc3bf0a7c86dccad914fa46406363dbf",
+   "box": [
+    34.9445,
+    28.8607,
+    36.0738,
+    29.3834
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-36-25",
+   "name": "تبوك 36 / 25",
+   "file": "saudi/north-36-25.zip",
+   "size": 61256,
+   "sha256": "01147f84ddab38d10f031d1e982d0e607a9bf6878cec120de2b801be761feab1",
+   "box": [
+    36.6586,
+    25.3669,
+    37.1704,
+    26.1325
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-36-26",
+   "name": "تبوك 36 / 26",
+   "file": "saudi/north-36-26.zip",
+   "size": 290450,
+   "sha256": "051dca0a2c8f110e932d2455e4b3db25c37e870dd5f4e9a8a140ffc33f59c23b",
+   "box": [
+    36.0127,
+    25.8811,
+    37.3093,
+    27.291
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-36-27",
+   "name": "تبوك 36 / 27",
+   "file": "saudi/north-36-27.zip",
+   "size": 211592,
+   "sha256": "b2f7224a7747feb64d42dea530fdaf556fcab263e83d217767ee54e66e6a75f3",
+   "box": [
+    35.8487,
+    26.848,
+    37.0084,
+    28.3479
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-36-28",
+   "name": "تبوك 36 / 28",
+   "file": "saudi/north-36-28.zip",
+   "size": 900774,
+   "sha256": "58a2b6cf6e0fc6a791439ebfb83240313169649f3a2bf7aa5f58b01e7e5ffde3",
+   "box": [
+    35.5164,
+    27.3003,
+    37.0881,
+    29.0678
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-36-29",
+   "name": "تبوك 36 / 29",
+   "file": "saudi/north-36-29.zip",
+   "size": 61686,
+   "sha256": "1acece9728579054ca0311241a785426f49a9ec0528c43e5b056d0888d6df86c",
+   "box": [
+    35.4014,
+    28.8455,
+    36.9119,
+    29.8937
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-37-24",
+   "name": "تبوك 37 / 24",
+   "file": "saudi/north-37-24.zip",
+   "size": 121435,
+   "sha256": "3940a709cadf8e59f20c7ce8b43e5d788138b85707411e5c6c87ed0d8f7912db",
+   "box": [
+    37.2337,
+    24.5414,
+    38.0566,
+    25.0615
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-37-25",
+   "name": "تبوك 37 / 25",
+   "file": "saudi/north-37-25.zip",
+   "size": 260390,
+   "sha256": "31449ade5c57438ce90a8e98a749c319889a57720b0600b8f1e4e666eb7b2efe",
+   "box": [
+    36.8192,
+    24.9542,
+    38.0566,
+    26.1461
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-37-26",
+   "name": "تبوك 37 / 26",
+   "file": "saudi/north-37-26.zip",
+   "size": 81974,
+   "sha256": "c9eebea9d9425155a45dfc4c92bb4e30d8ba5e41fbef9b643fc6f125a3285a4f",
+   "box": [
+    36.86,
+    25.9637,
+    38.7741,
+    27.0251
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-37-27",
+   "name": "تبوك 37 / 27",
+   "file": "saudi/north-37-27.zip",
+   "size": 88244,
+   "sha256": "548323a7ec7d08690a21fe983e8804fea917be552da0368236f96092e2d6663c",
+   "box": [
+    36.8254,
+    26.8508,
+    38.0052,
+    28.2486
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-37-28",
+   "name": "تبوك 37 / 28",
+   "file": "saudi/north-37-28.zip",
+   "size": 172462,
+   "sha256": "514c08ce3fd0ce5ef882fb5d5687e63df8eb6aaf586ffbe24834957656646053",
+   "box": [
+    36.879,
+    27.6872,
+    38.0573,
+    29.2843
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-37-29",
+   "name": "تبوك 37 / 29",
+   "file": "saudi/north-37-29.zip",
+   "size": 20635,
+   "sha256": "d8c072740ad129ef71c872663f98bb9cee97ec4a361f690b4ed159095098768f",
+   "box": [
+    37.0154,
+    28.924,
+    37.9753,
+    29.9426
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-37-30",
+   "name": "تبوك 37 / 30",
+   "file": "saudi/north-37-30.zip",
+   "size": 83057,
+   "sha256": "e355bdacead234967974c1826ba0d14fa8e8d9b629908c6659a056cb6c4b3280",
+   "box": [
+    37.521,
+    30.0082,
+    38.2058,
+    31.012
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-37-31",
+   "name": "تبوك 37 / 31",
+   "file": "saudi/north-37-31.zip",
+   "size": 370771,
+   "sha256": "52773dd80f5c2ade26e041b4722732721a5269a5599a75978027e1b958af0854",
+   "box": [
+    37.0174,
+    30.8364,
+    38.0731,
+    31.6874
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-38-24",
+   "name": "تبوك 38 / 24",
+   "file": "saudi/north-38-24.zip",
+   "size": 30090,
+   "sha256": "4e9fc01a14678e5f320b2e87f60de781f81044962a90d23f42969b4dd550722c",
+   "box": [
+    37.3026,
+    24.7243,
+    38.0566,
+    25.0615
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-38-26",
+   "name": "تبوك 38 / 26",
+   "file": "saudi/north-38-26.zip",
+   "size": 55393,
+   "sha256": "408fff8ec21dbe703279f95d5ee383169ff0bbcce77e5861dede4865a7a744d4",
+   "box": [
+    37.8473,
+    26.7616,
+    38.9402,
+    27.0899
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-38-27",
+   "name": "تبوك 38 / 27",
+   "file": "saudi/north-38-27.zip",
+   "size": 276218,
+   "sha256": "89eadd418473d2211c9df2e33ba08fe311f2a1a3db151f15144e73958a552680",
+   "box": [
+    37.8473,
+    26.9258,
+    40.0093,
+    28.2642
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-38-28",
+   "name": "تبوك 38 / 28",
+   "file": "saudi/north-38-28.zip",
+   "size": 102081,
+   "sha256": "392a25242b7eccb11d5d99078e1203872ece4655c5595d8d5bb159c077f8b1e4",
+   "box": [
+    37.9732,
+    27.8181,
+    39.1076,
+    29.253
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-38-29",
+   "name": "تبوك 38 / 29",
+   "file": "saudi/north-38-29.zip",
+   "size": 345876,
+   "sha256": "40f21b3b6e9ac31c2dfd42b7ffed69e256dfa58a90592cca3f4f9bdaab47d22f",
+   "box": [
+    37.9769,
+    28.2645,
+    39.0725,
+    30.179
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-38-30",
+   "name": "تبوك 38 / 30",
+   "file": "saudi/north-38-30.zip",
+   "size": 434310,
+   "sha256": "d734c869a95d5fa3b6ceabfe4a0aaa75797ddd993c066c9f75790e37bac1db42",
+   "box": [
+    37.9442,
+    29.7187,
+    39.0387,
+    30.7237
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-38-31",
+   "name": "تبوك 38 / 31",
+   "file": "saudi/north-38-31.zip",
+   "size": 198535,
+   "sha256": "b34d86bdc882fa5dc87601d18eae89af47dbd601f04cd8fc8da04be03fd5025f",
+   "box": [
+    37.8766,
+    31.3155,
+    39.0198,
+    31.9985
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-39-27",
+   "name": "تبوك 39 / 27",
+   "file": "saudi/north-39-27.zip",
+   "size": 46020,
+   "sha256": "a84d29d0393c6af4bab9be743b4024e275e0f33a2aa6514d420c3efff76ae67b",
+   "box": [
+    38.901,
+    27.2666,
+    40.0093,
+    27.4686
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-39-28",
+   "name": "تبوك 39 / 28",
+   "file": "saudi/north-39-28.zip",
+   "size": 70640,
+   "sha256": "6d2b2ef946458d918648df9bcadcd121550339e500cb5eed3d6f6860016cf246",
+   "box": [
+    38.2357,
+    28.0414,
+    39.1174,
+    29.253
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-39-29",
+   "name": "تبوك 39 / 29",
+   "file": "saudi/north-39-29.zip",
+   "size": 353910,
+   "sha256": "9461b96f0d5d4eba8887c6d7a143a11114b429c7693b0316f0e2bff1aa947e16",
+   "box": [
+    38.9091,
+    29.2706,
+    40.1578,
+    30.0758
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-39-30",
+   "name": "تبوك 39 / 30",
+   "file": "saudi/north-39-30.zip",
+   "size": 30381,
+   "sha256": "56b2739bd1dd6d02fa3ec9ccc07030b8d6d17a150474040654c884b9f16d6bc5",
+   "box": [
+    38.8972,
+    29.9135,
+    40.1148,
+    30.1607
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-39-31",
+   "name": "تبوك 39 / 31",
+   "file": "saudi/north-39-31.zip",
+   "size": 122947,
+   "sha256": "fd1428321785baeb9fdfbc99a17ba0afe1edbf177b2c84aa3746f465683bc366",
+   "box": [
+    38.615,
+    31.2765,
+    40.113,
+    31.9994
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-39-32",
+   "name": "تبوك 39 / 32",
+   "file": "saudi/north-39-32.zip",
+   "size": 2210,
+   "sha256": "99f3e587ad2e218331111e6e54f07aef919ae59f383958be2bcbdd005e75b087",
+   "box": [
+    39.1386,
+    32.0187,
+    39.9608,
+    32.1029
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-40-27",
+   "name": "تبوك 40 / 27",
+   "file": "saudi/north-40-27.zip",
+   "size": 39525,
+   "sha256": "2a77ba66ad20eb6dd81b412eee8378778a3b1c9269db24d4dc8cb117fc43c579",
+   "box": [
+    38.901,
+    27.1957,
+    40.0411,
+    27.4686
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-40-28",
+   "name": "تبوك 40 / 28",
+   "file": "saudi/north-40-28.zip",
+   "size": 31155,
+   "sha256": "d7cde3f9e40315f8df31ea090c89b33f955b621285dd5e4968cdf5c39ac313af",
+   "box": [
+    40.0715,
+    28.6414,
+    40.3401,
+    29.175
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-40-29",
+   "name": "تبوك 40 / 29",
+   "file": "saudi/north-40-29.zip",
+   "size": 560002,
+   "sha256": "b1323f54e3521ad72a3874c87d07e8dd5353f8be6becd0e97428eaf9ae29b09e",
+   "box": [
+    39.8261,
+    28.9956,
+    41.4167,
+    30.0621
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-40-30",
+   "name": "تبوك 40 / 30",
+   "file": "saudi/north-40-30.zip",
+   "size": 320003,
+   "sha256": "1638eb7b1c3f99d0480ed60d9069122980bb737b635456398e1094e43d7bb7b3",
+   "box": [
+    39.9448,
+    29.9081,
+    41.0297,
+    31.025
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-40-31",
+   "name": "تبوك 40 / 31",
+   "file": "saudi/north-40-31.zip",
+   "size": 68048,
+   "sha256": "b5e5a5c85a91b5a4ebfa5963b26bd578b053918308c8b4899dea619899b354a8",
+   "box": [
+    39.9292,
+    30.9792,
+    41.0092,
+    31.997
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-41-29",
+   "name": "تبوك 41 / 29",
+   "file": "saudi/north-41-29.zip",
+   "size": 111472,
+   "sha256": "0f3216ed09490662fc35cf54c949172a030ac5799c090d851bf1cfa753beafbe",
+   "box": [
+    40.4157,
+    29.1778,
+    42.134,
+    29.796
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-41-30",
+   "name": "تبوك 41 / 30",
+   "file": "saudi/north-41-30.zip",
+   "size": 293135,
+   "sha256": "02eeaf5daddd2176e8b6346ca590b80912f324c61a311065f1a0d64ec02a3025",
+   "box": [
+    40.9785,
+    30.4505,
+    42.0358,
+    31.0261
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-41-31",
+   "name": "تبوك 41 / 31",
+   "file": "saudi/north-41-31.zip",
+   "size": 116777,
+   "sha256": "23236eeddceae64aecaf09691e454c61cbe383cf437174ece5383508a14c19b3",
+   "box": [
+    40.9994,
+    30.9758,
+    42.3308,
+    31.5138
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-42-28",
+   "name": "تبوك 42 / 28",
+   "file": "saudi/north-42-28.zip",
+   "size": 137317,
+   "sha256": "a74407257b6568b9395b03634ef2d6ca39d68a18c06b85425072506b65e3b4cf",
+   "box": [
+    42.0703,
+    28.2825,
+    43.3985,
+    29.9129
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-42-29",
+   "name": "تبوك 42 / 29",
+   "file": "saudi/north-42-29.zip",
+   "size": 262594,
+   "sha256": "54f1240fef32754124e4de06592a3723acfc3d03cad879fb08a4714fe1bfb0a0",
+   "box": [
+    41.4167,
+    28.5887,
+    43.5523,
+    30.2876
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-42-30",
+   "name": "تبوك 42 / 30",
+   "file": "saudi/north-42-30.zip",
+   "size": 167666,
+   "sha256": "f3b689e4d4ea3d23ab941cdea546b4f5151a73f680b9f7cc035cded2676a3438",
+   "box": [
+    41.4451,
+    29.9057,
+    42.9456,
+    31.3766
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-42-31",
+   "name": "تبوك 42 / 31",
+   "file": "saudi/north-42-31.zip",
+   "size": 26690,
+   "sha256": "40aab84ab3bd9871013c9ba52c67eb75b23232a2091b5f32ac5042de0e89accf",
+   "box": [
+    41.4451,
+    30.9901,
+    42.3308,
+    31.3766
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-43-28",
+   "name": "تبوك 43 / 28",
+   "file": "saudi/north-43-28.zip",
+   "size": 178152,
+   "sha256": "d923bba4192fc71e6370cc9fe03655a7756a1c9186452aed9813f4777407f227",
+   "box": [
+    43.1856,
+    27.8605,
+    44.8932,
+    29.3919
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-43-29",
+   "name": "تبوك 43 / 29",
+   "file": "saudi/north-43-29.zip",
+   "size": 350715,
+   "sha256": "c4689030e35ea099c2a085efae60457ac2687530b54ba0965a809a4059c60567",
+   "box": [
+    42.6749,
+    28.7837,
+    44.0303,
+    29.9749
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-43-30",
+   "name": "تبوك 43 / 30",
+   "file": "saudi/north-43-30.zip",
+   "size": 13601,
+   "sha256": "4bdc0989401d76cbb04233944e4a4d7183378958d955775b1d586577faa5202f",
+   "box": [
+    43.1365,
+    30.0031,
+    43.6682,
+    30.3523
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-44-27",
+   "name": "تبوك 44 / 27",
+   "file": "saudi/north-44-27.zip",
+   "size": 143950,
+   "sha256": "242a58668f84f5449545432e289e7280f2fc360e1518e85a436226cddae6085c",
+   "box": [
+    43.758,
+    27.3763,
+    45.3907,
+    28.7649
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-44-28",
+   "name": "تبوك 44 / 28",
+   "file": "saudi/north-44-28.zip",
+   "size": 259474,
+   "sha256": "7b6bb730f5e8c70c91da645ce50a8b06343f60b5cd399b90302c28af6f753001",
+   "box": [
+    43.758,
+    27.8605,
+    45.3912,
+    29.1944
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-44-29",
+   "name": "تبوك 44 / 29",
+   "file": "saudi/north-44-29.zip",
+   "size": 127568,
+   "sha256": "6276a8c861d3183ddbe001edfc8249b5e850742a8dc5d7718f0b16a897ddd6da",
+   "box": [
+    43.5834,
+    28.7858,
+    44.9661,
+    29.6901
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-45-27",
+   "name": "تبوك 45 / 27",
+   "file": "saudi/north-45-27.zip",
+   "size": 31544,
+   "sha256": "d4d83459cd97924d76f5e37ed453b43deaa251880baf2c2fc9c01bf0468afd08",
+   "box": [
+    44.9129,
+    27.7065,
+    45.3907,
+    28.0338
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-45-28",
+   "name": "تبوك 45 / 28",
+   "file": "saudi/north-45-28.zip",
+   "size": 63110,
+   "sha256": "16cc7155b08995c79b3247b484b5257861bb3d61f9864b23db8d121956e8797b",
+   "box": [
+    44.8452,
+    27.8821,
+    45.3912,
+    28.8413
+   ],
+   "region": "north"
+  },
+  {
+   "id": "north-45-29",
+   "name": "تبوك 45 / 29",
+   "file": "saudi/north-45-29.zip",
+   "size": 3284,
+   "sha256": "810399834f5e17b0f24675fc5b043a95139817acf97b93f4638ec4a1ee5f67bf",
+   "box": [
+    45.1247,
+    29.1037,
+    45.8476,
+    29.1591
+   ],
+   "region": "north"
   }
  ]
 }
