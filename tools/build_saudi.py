@@ -66,7 +66,7 @@ class Reader(osmium.SimpleHandler):
                                   'lon': n.location.lon, 'tags': {t.k: t.v for t in n.tags}})
     def way(self, w):
         tags = {t.k: t.v for t in w.tags}
-        if 'highway' in tags:
+        if 'highway' in tags and tags.get('access') not in ('private', 'no'):
             self.elements.append({'type': 'way', 'id': w.id, 'tags': tags,
                                   'nodes': [n.ref for n in w.nodes]})
     def relation(self, r):
@@ -105,8 +105,10 @@ def main():
                     extract(regional, part, '-b', f'{x},{y},{x+1},{y+1}')
                     reader = Reader()
                     reader.apply_file(str(part))
+                    nodes = {e['id'] for e in reader.elements if e['type'] == 'node'}
                     if not any(e['type'] == 'way' and e.get('tags', {}).get('highway') in
-                               ('motorway','trunk','primary','secondary','tertiary','residential','unclassified')
+                               ('motorway','trunk','primary','secondary','tertiary','residential','unclassified','living_street','service')
+                               and sum(n in nodes for n in e.get('nodes', [])) >= 2
                                for e in reader.elements):
                         continue
                     map_id = f'{region}-{x}-{y}'
